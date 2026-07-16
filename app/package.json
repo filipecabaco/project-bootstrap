@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@babel/compat-data": "~7.8.0",
-    "@babel/core": "7.8.4",
+    "@babel/core": "7.29.6",
     "@babel/preset-env": "7.8.4",
     "@babel/preset-react": "7.8.3",
     "babel-loader": "8.0.6",
